@@ -1,0 +1,50 @@
+version: "3.1"
+
+stories:
+
+- story: saudacao
+  steps:
+    - intent: saudacao
+    - action: utter_saudacao
+
+- story: saudacao + recomendacao
+  steps:
+    - intent: saudacao
+    - action: utter_saudacao
+    - intent: pedir_recomendacao
+    - action: action_recomendar_livro
+
+- story: buscar por titulo
+  steps:
+    - intent: buscar_livro_por_titulo
+    - action: action_buscar_por_titulo
+
+- story: buscar por autor
+  steps:
+    - intent: buscar_livro_por_autor
+    - action: action_buscar_por_autor
+
+- story: buscar por assunto
+  steps:
+    - intent: buscar_livro_por_assunto
+    - action: action_buscar_por_assunto
+
+- story: recomendacao direta
+  steps:
+    - intent: pedir_recomendacao
+    - action: action_recomendar_livro
+
+- story: sinopse direta
+  steps:
+    - intent: pedir_sinopse
+    - action: action_sinopse_livro
+
+- story: pergunta geral
+  steps:
+    - intent: perguntas_gerais
+    - action: utter_perguntas_gerais
+
+- story: despedida
+  steps:
+    - intent: despedida
+    - action: utter_despedida

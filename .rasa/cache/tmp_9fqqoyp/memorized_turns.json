@@ -1,0 +1,23 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJwtisEJwCAMAFfJAJ3AVUoJVvII2ERi9CPu3kD7u+PuXPuA1Ywm5uKskmB9gJIfSvBL5e4k8Y5OFg9LqCe4Ry/ZIk9TbGro7KPq3tcLIAEjKQ==": "action_buscar_por_titulo",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohqbQ4ObEIKF1WlB9fkF8UX5JZUpqTX0ucqVDdSPqItyAWAJV+SUI=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJLE4Pj21KDGzuLY2FgAz4CAh": "utter_perguntas_gerais",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJLE4Pj21KDGzuJaAcaUlJalF8Ri6iDA3FgAe5UJr": "action_listen",
+    "eJwtisEJwDAIAFdxgE6QVUoRG3wEWg1q+gnZvUL7u+Nun2uD2Y0fpBpNpcD8AIVuLvDL1TxY8h3Olk+T1ChwDq9kmR9T7GpI7kNC1zpeQ0gjlQ==": "action_buscar_por_assunto",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohqbQ4ObEIKF1WlB9fkF8Un1hcXJpXkl9LnLFQ7cgaSbAiFgB3DEqG": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUlMyWxtjYWAFsRHRE=": "utter_despedida",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUlMyWxloA5pSUlqUXxCOX4TIoFANnTOTs=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhIDUlsyi+ODMvv6A4tbY2FgDUZh7i": "action_sinopse_livro",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhIDUlsyi+ODMvv6A4tZY4s6CqgWaWFeUTNDIWAApWPxA=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+2NhYAPkUcrw==": "utter_saudacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1XjMiQUAL4M4FQ==": "action_listen",
+    "eJwtisEJwCAMAFfJAJ3AVUoJUfIQ2kRi9CPu3kD7u+PuXPuA1YwnUvGqkmB9gEIPJ/jlrt1Z4h2dLZ4qoZ4gj17IIk9TbGpIw9X2vl78iSKz": "action_buscar_por_autor",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohqbQ4ObEIKF1WlB9fkF8Un1hakl9US5yhUM0IbUQbHwsAsMxH4A==": "action_listen",
+    "eJydjkEKwCAMBL/iA/oCv1JKCJpDoEaJsRfx7xUqvRZ624Fh2L2PzfWidAEG4yze9WeAYCLvFpxcjWS6rZJOh2WieVexRQyYx0emmZHCa//ufNwpFFlBKeREsoLHDdSiVyY=": "action_recomendar_livro",
+    "eJydjsEJwCAQBFuxgFRgKyHIofcQ4inn6UfsPUKCLyEkv12YHXZvfVMtMVYDVnwkrdodDEFArZ5y+ixIgy0ZeTCeRhWtMhQHFmJ/0RQRZDPp356XOwmdZ8NoY0D6IpwTHu7Ki4cr9XEBDZl6Uw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhIDUlsyi+KDU5Pzc1LyUxOTG/tjYWAHK0IMI=": "action_recomendar_livro",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhIDUlsyi+KDU5Pzc1LyUxOTG/ljgD4VqKgGaXFeUTZ3QsAFTzQ+8=": "action_listen"
+  }
+}

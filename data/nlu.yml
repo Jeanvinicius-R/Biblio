@@ -1,0 +1,122 @@
+version: "3.1"
+
+nlu:
+
+# -------------------------
+# SAUDAÇÃO
+# -------------------------
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - e aí
+    - bom dia
+    - boa tarde
+    - boa noite
+    - olá, tudo bem?
+    - opa
+    - fala ai
+    - oi chatbot
+    - oi tudo bem?
+    - como você está?
+    - tem alguém aí?
+
+# -------------------------
+# DESPEDIDA
+# -------------------------
+- intent: despedida
+  examples: |
+    - tchau
+    - até mais
+    - valeu
+    - até logo
+    - obrigado, tchau
+    - falou
+    - até breve
+    - fui
+    - nos vemos depois
+
+# -------------------------
+# BUSCAR POR TÍTULO
+# -------------------------
+- intent: buscar_livro_por_titulo
+  examples: |
+    - quero o livro [Dom Casmurro](titulo)
+    - estou procurando o livro [1984](titulo)
+    - tem o livro [O Pequeno Príncipe](titulo)?
+    - me mostra o livro [Harry Potter](titulo)
+    - buscar livro [A Culpa é das Estrelas](titulo)
+    - você conhece o livro [It](titulo)?
+    - quero ler [Senhor dos Anéis](titulo)
+    - me fala sobre o livro [Drácula](titulo)
+    - tem disponível [O Hobbit](titulo)?
+    - me dá informações sobre [Percy Jackson](titulo)
+
+# -------------------------
+# BUSCAR POR AUTOR
+# -------------------------
+- intent: buscar_livro_por_autor
+  examples: |
+    - quero livros do [Machado de Assis](autor)
+    - quero um livro do [Machado de Assis](autor)
+    - me indica um livro do [Machado de Assis](autor)
+    - tem livros de [Stephen King](autor)?
+    - livros do autor [Clarice Lispector](autor)
+    - obras de [Gabriel Garcia Marquez](autor)
+    - o que [J. K. Rowling](autor) escreveu?
+    - quero ler algo de [George Orwell](autor)
+    - me recomenda livros do [Paulo Coelho](autor)
+
+# -------------------------
+# BUSCAR POR ASSUNTO
+# -------------------------
+- intent: buscar_livro_por_assunto
+  examples: |
+    - quero livros de [romance](assunto)
+    - livros sobre [ficção científica](assunto)
+    - tem livros de [terror](assunto)?
+    - me indica algo de [aventura](assunto)
+    - quero aprender sobre [programação](assunto)
+    - livros sobre [história](assunto)
+    - quero ler algo de [fantasia](assunto)
+    - me recomenda livros de [filosofia](assunto)
+
+# -------------------------
+# PEDIR RECOMENDAÇÃO
+# -------------------------
+- intent: pedir_recomendacao
+  examples: |
+    - me indica um livro
+    - recomenda um livro para mim
+    - quero sugestão de leitura
+    - o que eu posso ler?
+    - me sugere um livro bom
+    - indica um livro interessante
+    - quero algo bom para ler
+    - qual livro você recomenda?
+
+# -------------------------
+# PEDIR SINOPSE
+# -------------------------
+- intent: pedir_sinopse
+  examples: |
+    - qual a sinopse de [Dom Casmurro](titulo)
+    - me conta a história de [1984](titulo)
+    - sobre o que é [O Pequeno Príncipe](titulo)?
+    - qual é a história do livro [It](titulo)?
+    - me explica o livro [Drácula](titulo)
+    - quero saber do que se trata [O Hobbit](titulo)
+
+# -------------------------
+# PERGUNTAS GERAIS (PROFESSOR)
+# -------------------------
+- intent: perguntas_gerais
+  examples: |
+    - o que você faz?
+    - você é um chatbot?
+    - qual sua função?
+    - como você funciona?
+    - você pode me ajudar?
+    - que tipo de livro você recomenda?
+    - você conhece livros famosos?
+    - você pode falar sobre literatura?

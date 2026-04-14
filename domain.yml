@@ -1,0 +1,52 @@
+version: "3.1"
+
+intents:
+  - saudacao
+  - buscar_livro_por_titulo
+  - buscar_livro_por_autor
+  - buscar_livro_por_assunto
+  - pedir_recomendacao
+  - pedir_sinopse
+  - despedida
+  - perguntas_gerais
+
+entities:
+  - titulo
+  - autor
+  - assunto
+
+slots:
+  titulo:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: titulo
+
+  autor:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: autor
+
+  assunto:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: assunto
+
+responses:
+  utter_saudacao:
+    - text: "Olá! Como posso te ajudar a encontrar um livro?"
+
+  utter_despedida:
+    - text: "Até logo! Volte sempre 📚"
+
+  utter_perguntas_gerais:
+    - text: "Sou um chatbot de biblioteca! Posso te recomendar livros, mostrar sinopses e buscar por autor, título ou assunto."
+
+actions:
+  - action_buscar_por_titulo
+  - action_buscar_por_autor
+  - action_buscar_por_assunto
+  - action_recomendar_livro
+  - action_sinopse_livro

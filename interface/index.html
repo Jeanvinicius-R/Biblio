@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca — Assistente Virtual</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 2h14a2 2 0 012 2v16a2 2 0 01-2 2H4a2 2 0 01-2-2V4a2 2 0 012-2zm0 2v16h14V4H4zm2 3h10v2H6V7zm0 4h10v2H6v-2zm0 4h6v2H6v-2z"/>
+      </svg>
+    </div>
+    <span class="header-title">Biblioteca — Assistente</span>
+  </div>
+  <div class="status-label">
+    <div class="status-dot"></div>
+    online
+  </div>
+</header>
+
+<div class="chat-area" id="chatArea">
+  <div class="messages" id="messages">
+    <div class="divider-date" id="dateDivider"></div>
+  </div>
+</div>
+
+<div class="input-area">
+  <div class="suggestions" id="suggestions">
+    <button class="suggestion" onclick="useSuggestion(this)">Quero um livro chamado Dom Casmurro</button>
+    <button class="suggestion" onclick="useSuggestion(this)">Livros do Machado de Assis</button>
+    <button class="suggestion" onclick="useSuggestion(this)">Buscar livros sobre filosofia</button>
+    <button class="suggestion" onclick="useSuggestion(this)">Olá</button>
+  </div>
+  <div class="input-row">
+    <textarea id="msgInput" rows="1" placeholder="Digite sua mensagem..." onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+    <button class="send-btn" id="sendBtn" onclick="sendMessage()" title="Enviar">
+      <svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
